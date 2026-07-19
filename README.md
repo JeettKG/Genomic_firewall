@@ -24,3 +24,8 @@ venv\Scripts\activate
 python3 -m venv venv
 source venv/bin/activate
 
+### 3. Install Dependencies
+pip install -r requirements.txt
+
+4. Launch the App
+streamlit run app.py
